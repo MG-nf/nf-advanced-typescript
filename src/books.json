@@ -1,0 +1,32 @@
+{
+    "books":
+    [
+        {
+            "id": 0,
+            "createdAt": "2026-04-23",
+            "updatedAt": "2026-04-23",
+            "author": "Herman Melville",
+            "title": "Moby Dick",
+            "isbn": [978, "0132", "350884"],
+            "isAvailable": true
+        },
+        {
+            "id": 1,
+            "createdAt": "2026-04-23",
+            "updatedAt": "2026-04-23",
+            "author": "James Joyce",
+            "title": "Ulysses",
+            "isbn": [978, "0132", "350884"],
+            "isAvailable": true
+        },
+        {
+            "id": 2,
+            "createdAt": "2026-04-23",
+            "updatedAt": "2026-04-23",
+            "author": "Terry Pratchett",
+            "title": "The Light Fantastic",
+            "isbn": [978, "0132", "350884"],
+            "isAvailable": true
+        }
+    ]
+}
